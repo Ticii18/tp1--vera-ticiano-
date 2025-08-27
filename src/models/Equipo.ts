@@ -28,7 +28,7 @@ export class Equipo implements ICompetidor, IIdentificable {
         return `Equipo ${this.nombre} - Jugadores: ${this.listarIntegrantes().join(", ")}`;
     }
 
-    cantidad(): number{
+    get cantidad(): number {
         return this.#jugadores.length;
     }
 }

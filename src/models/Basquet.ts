@@ -7,6 +7,6 @@ export class Basquet extends Deporte {
     }
 
     validar(equipo: Equipo): boolean {
-        return equipo.cantidad() <= this.maxPorEquipo;
+        return equipo.cantidad <= this.maxPorEquipo;
     }
 }
